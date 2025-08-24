@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "minecraft:bowl" },
+    { "item": "blazebloom:blazebloom_petals" },
+    { "item": "blazebloom:blazebloom_petals" }
+  ],
+  "result": {
+    "id": "blazebloom:blazebloom_stew",
+    "count": 1
+  }
+}

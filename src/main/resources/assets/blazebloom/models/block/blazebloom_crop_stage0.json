@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/crop",
+  "textures": {
+    "crop": "blazebloom:block/blazebloom_crop_stage0"
+  }
+}

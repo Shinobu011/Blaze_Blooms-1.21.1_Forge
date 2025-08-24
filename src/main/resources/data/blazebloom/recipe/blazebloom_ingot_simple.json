@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "blazebloom:blazebloom_petals" },
+    { "item": "minecraft:iron_ingot" }
+  ],
+  "result": {
+    "id": "blazebloom:blazebloom_ingot",
+    "count": 1
+  }
+}

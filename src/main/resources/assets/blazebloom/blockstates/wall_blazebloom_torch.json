@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "blazebloom:block/wall_blazebloom_torch", "y": 270 },
+    "facing=south": { "model": "blazebloom:block/wall_blazebloom_torch", "y": 90 },
+    "facing=west":  { "model": "blazebloom:block/wall_blazebloom_torch", "y": 180 },
+    "facing=east":  { "model": "blazebloom:block/wall_blazebloom_torch" }
+  }
+}

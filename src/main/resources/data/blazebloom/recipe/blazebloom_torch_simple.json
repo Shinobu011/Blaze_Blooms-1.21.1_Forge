@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    " # ",
+    " S "
+  ],
+  "key": {
+    "#": { "item": "blazebloom:blazebloom_coal" },
+    "S": { "item": "minecraft:stick" }
+  },
+  "result": {
+    "id": "blazebloom:blazebloom_torch",
+    "count": 1
+  }
+}
