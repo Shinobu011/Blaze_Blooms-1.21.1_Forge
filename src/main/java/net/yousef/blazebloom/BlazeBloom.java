@@ -41,6 +41,7 @@ public class BlazeBloom {
         IEventBus modEventBus = context.getModEventBus();
         ModCreativeModeTabs.registerTabs();
         ModCreativeModeTabs.CREATIVE_TABS.register(modEventBus);
+
         ModItems.register(modEventBus);
         ModBlocks.BLOCKS.register(modEventBus);
         ModBlocks.register();
@@ -55,6 +56,9 @@ public class BlazeBloom {
 
     @SubscribeEvent
     public static void onClientSetup(FMLClientSetupEvent event) {
-
+        event.enqueueWork(() -> {
+            ItemBlockRenderTypes.setRenderLayer(ModBlocks.BLAZEBLOOM_TORCH.get(), RenderType.cutout());
+            ItemBlockRenderTypes.setRenderLayer(ModBlocks.BLAZEBLOOM_WALL_TORCH.get(), RenderType.cutout());
+        });
     }
 }

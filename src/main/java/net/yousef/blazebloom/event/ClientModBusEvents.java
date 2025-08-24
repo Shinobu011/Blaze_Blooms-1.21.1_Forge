@@ -13,6 +13,8 @@ import net.yousef.blazebloom.block.ModBlocks;
 public class ClientModBusEvents {
     @SubscribeEvent
     public static void registerRenderTypes(final FMLClientSetupEvent event) {
-
+        event.enqueueWork(() -> {
+            ItemBlockRenderTypes.setRenderLayer(ModBlocks.BLAZEBLOOM_CROP.get(), RenderType.cutout());
+        });
     }
 }
